@@ -1,0 +1,44 @@
+[
+  {
+    "id": "amber-travel-spray",
+    "name": "Amber travel spray",
+    "cat": "Light glass",
+    "img": "photos/7.jpg",
+    "post": "https://www.instagram.com/luxeedrops/reel/DgdeRKPtWSe/"
+  },
+  {
+    "id": "black-torso-bottle",
+    "name": "Black torso bottle",
+    "cat": "Dark glass",
+    "img": "photos/11.jpg",
+    "post": "https://www.instagram.com/luxeedrops/reel/DgUuB6mRlLl/"
+  },
+  {
+    "id": "glass-decant",
+    "name": "Glass decant",
+    "cat": "Light glass",
+    "img": "photos/0.jpg",
+    "post": "https://www.instagram.com/luxeedrops/reel/Dg7_Fq0ohxW/"
+  },
+  {
+    "id": "studded-black-flacon",
+    "name": "Studded black flacon",
+    "cat": "Dark glass",
+    "img": "photos/10.jpg",
+    "post": "https://www.instagram.com/luxeedrops/reel/DgYTJqFxVFz/"
+  },
+  {
+    "id": "silver-patterned-bottle",
+    "name": "Silver patterned bottle",
+    "cat": "Light glass",
+    "img": "photos/8.jpg",
+    "post": "https://www.instagram.com/luxeedrops/reel/DgcV22IRP0r/"
+  },
+  {
+    "id": "black-square-bottle",
+    "name": "Black square bottle",
+    "cat": "Dark glass",
+    "img": "photos/4.jpg",
+    "post": "https://www.instagram.com/luxeedrops/reel/DgvbLJbx3zm/"
+  }
+]
